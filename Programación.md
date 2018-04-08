@@ -1,0 +1,9 @@
+- Propositos iniciales y objetivos. "Responsable: Adrián Higuerey"
+- Programación del DEMOQE128 (conversión ADC, cuantización 12b)
+  - limitaciones de 115200 baud => modificación de protocolo para dar ancho de banda al canal 1 => tiempo de interrupciones para muestreo (frec muestreo) por canal analógico
+  - codificacion del protocolo: explicar F1, F2; señales de sensores digitales (1 = off, 0 = on)
+- Programación de interfaz de usuario
+  - Por qué processing? -> compatibilidad con Java para el procesamiento de la señal del microfono
+  - Recepción serial: sincronización, tamaño del buffer de lectura, decodificación.
+  - Procesamiento: Algoritmo YIN (DE TARSOS!), inicialización de clase PitchDetector, variable "dataSize" (en decodificación, y en el draw), resultado guardado en lista de "float" de tamaño limitado.
+  - Interfaz: distribución de la interface, indicador por encima/debajo/en la nota, modos de operación => selección del tono de referencia, funcionamiento de "stop"
