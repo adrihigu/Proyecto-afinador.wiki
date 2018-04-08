@@ -8,3 +8,4 @@
   - Recepción serial: sincronización, tamaño del buffer de lectura, decodificación.
   - Procesamiento: Algoritmo YIN (DE TARSOS!), inicialización de clase PitchDetector, variable "dataSize" (en decodificación, y en el draw), resultado guardado en lista de "float" de tamaño limitado.
   - Interfaz: distribución de la interface, indicador por encima/debajo/en la nota, modos de operación => selección del tono de referencia, funcionamiento de "stop"
+- REFERENCIAS
