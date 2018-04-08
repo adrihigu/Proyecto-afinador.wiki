@@ -5,3 +5,4 @@
   - Potenciómetro: funcionamiento, acondicionamiento (Res. protección), extremos de voltaje medidos
 - Componentes utilizados por etapa y valores reales esperados
 - Problemas durante
+- REFERENCIAS
