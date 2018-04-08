@@ -1,0 +1,7 @@
+- Explicación: seleccion de los integrados, voltajes usados (de los filtros y el DEMOQE), capacitores de Bypass
+- Circuitos de protección y regulación (Con diagrama)
+- Descripción de los sensores
+  - Microfono: funcionamiento, acondicionamiento, caracterización y pruebas realizadas (tablas?)
+  - Potenciómetro: funcionamiento, acondicionamiento (Res. protección), extremos de voltaje medidos
+- Componentes utilizados por etapa y valores reales esperados
+- Problemas durante
