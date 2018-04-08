@@ -1,0 +1,9 @@
+- Comentar:
+  - lectura a tiempo real
+  - excede el ancho de banda propuesto inicialmente (eso es bueno, lol): alcanza hasta un La6 (1720 Hz)
+  - elimina ruido de 60 Hz (mencionar observación del ruido cuando el pin del DEMOQE está flotando)
+  - gran exactitud, buena precisión (decir como mejorar la precisión en las conclusiones)
+  - sensibilidad menor a la deseada, pero suficiente
+  - problemas con multiples tonos
+  - funcionan los modos y la pausa
+  - ruido en la señal del potenciómetro (decir como eliminarlo en las conclusiones)
