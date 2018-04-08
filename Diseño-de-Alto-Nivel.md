@@ -1,0 +1,4 @@
+- Justificación del proyecto y fuente de ideas
+- Metodología de diseño (evolución de los primeros esquemas teóricos del proyecto)
+- Desarrollo teórico de filtros usados
+- Diagrama de bloques (explicado)
