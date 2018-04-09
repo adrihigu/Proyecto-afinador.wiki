@@ -1,5 +1,5 @@
 ### DISEÑO
-[[/C:\Users\Jorge\Documents\GitHub\Proyecto-afinador.wiki\Imagenes]]
+[[/Imagenes/Captura.png]]
 
 
 ### COMPONENTES UTILIZADOS
