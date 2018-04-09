@@ -1,0 +1,7 @@
+- Expectativas vs Realidad
+  - BW superior al esperado
+  - Objetivo de procesamiento en tiempo real logrado
+  - Resultados aceptables
+- Se puede mejorar...
+  - conversión de la señal del potenciometro sin ruido añadiendo filtro pasa bajos con frecuencia de corte pequeña
+  - la precisión en la lectura incluyendo niveles adicionales por tono
