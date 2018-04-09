@@ -31,7 +31,7 @@ FOTO: AFINADOR GUITARRA
 
 **Cronograma de Actividades**
 
-
+FOTO: TABLA CRONOGRAMA
 
 **Referencias**
 - [Voice Tuner and its Effects (Nitin Sitaraman, Emmanuel Denloye)](https://people.ece.cornell.edu/land/courses/ece4760/FinalProjects/s2009/ns325_eod2/ns325_eod2/index.html)
