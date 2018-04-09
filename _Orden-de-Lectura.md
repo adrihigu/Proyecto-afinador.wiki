@@ -1,0 +1,6 @@
+1. [Introducción](https://github.com/adrihigu/Proyecto-afinador/wiki/Introducci%C3%B3n)
+2. [Diseño Alto Nivel](https://github.com/adrihigu/Proyecto-afinador/wiki/Dise%C3%B1o-de-Alto-Nivel)
+3. [Diseño Bajo Nivel](https://github.com/adrihigu/Proyecto-afinador/wiki/Dise%C3%B1o-de-Bajo-Nivel)
+4. [Programación](https://github.com/adrihigu/Proyecto-afinador/wiki/Programaci%C3%B3n)
+5. [Resultados](https://github.com/adrihigu/Proyecto-afinador/wiki/Resultados)
+6. [Conclusiones](https://github.com/adrihigu/Proyecto-afinador/wiki/Conclusiones)
