@@ -1,3 +1,16 @@
+# DISEÑO
+
+# COMPONENTES UTILIZADOS
+
+# RESULTADOS/COMPORTAMIENTO DEL SISTEMA 
+
+
+
+
+
+
+
+
 - Responsable: Jorge Garrido
 - Explicación: seleccion de los integrados, voltajes usados (de los filtros y el DEMOQE), capacitores de Bypass
 - Circuitos de protección y regulación (con diagrama circuital)
