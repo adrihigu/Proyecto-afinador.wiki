@@ -1,5 +1,5 @@
 ### DISEÑO
-[[/Imagenes/Captura.png]]
+[[/Imagenes/Captura.PNG]]
 
 
 ### COMPONENTES UTILIZADOS
