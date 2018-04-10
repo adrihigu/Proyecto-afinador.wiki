@@ -6,12 +6,24 @@ Esta etapa consta del dispositivo analógico que se encarga de adquirir, procesa
 
 El sistema de adquisición de la señal de audio consiste en el siguiente circuito:
 
-[[/Imagenes/Captura1.PNG]]
+[[/Imagenes/Captura1.png]]
 
+_Figura 1. Diseño del sistema de adquisición y procesamiento de la señal de audio_
 
+De acuerdo a la figura 1, el sistema se compone básicamente de 5 bloques o etapas, el bloque azul consta del micrófono y su resistencia de protección; el bloque naranja consta del filtro pasa alto de primer orden; el bloque rojo representa un amplificador de señal de voltaje; el bloque verde es el filtro pasa-bajo, "sallen key", de segundo orden; y el bloque morado es la tierra virtual.
 
+Con el propósito de, en términos generales, estudiar y simular el sistema, se utilizó en el bloque azul una fuente sinusoidal con las características vistas en la figura 1. Sin embargo, este bloque en realidad tiene la siguiente estructura.
 
-[[/Imagenes/Captura.PNG]]
+[[/Imagenes/Captura2.png]]
+
+_Figura 2. Micrófono con su resistencia de protección. Para "encender" el micrófono este debe venir alimentado a través de una resistencia, tal y como se muestra en la figura. Mientras más pequeña la resistencia, más grande será la señal del micrófono, para una resistencia de 2.4 k la amplitud promedio que se registró de la señal del micrófono fue de 100 mV aproximadamente_
+
+Ahora bien, el bloque azul es entonces conectado al filtro pasa-alto del bloque naranja de la figura 1. La frecuencia de corte de de este filtro viene dada por la siguiente ecuación,
+
+[[/Imagenes/Captura3.png]]
+
+De acuerdo a la ecuación 1, la frecuencia de corte del filtro pasa-alto, con R = 10k y C = 100 nF, es de 159,15 Hz aproximadamente. La función de la etapa en cuestión es filtrar frecuencias por debajo de los 100 Hz, en especial la señal de ruido blanco de 60 Hz. Así, se decidió por utilizar los componentes anteriormente mencionados.
+
 
 
 ### COMPONENTES UTILIZADOS
