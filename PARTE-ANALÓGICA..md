@@ -68,9 +68,21 @@ Para la tierra virtual y el filtro pasa-bajos se utilizó un operacional LM-358N
 
 ### RESULTADOS/COMPORTAMIENTO DEL SISTEMA 
 
+De acuerdo a las simulaciones, la respuesta en frecuencia del sistema de adquisición de audio se presenta en las siguientes figuras,
 
+[[/Imagenes/Captura8.png]]
 
+Figura 5. Frecuencia de corte inferior del sistema de adquisición de audio. Frecuencia a 3 dB.
 
+[[/Imagenes/Captura9.png]]
+
+Figura 6. Respuesta en frecuencia del sistema de adquisición de audio. Amplitud en dB del rango de frecuencias que pasan del filtro; es decir, las frecuencias a trabajar.
+
+[[/Imagenes/Captura10.png]]
+
+Figura 7. Frecuencia de corte superior del sistema de adquisición de audio. Frecuencia a 3 dB.
+
+Como se pudo ver en las figuras previas, la respuesta en frecuencia, de acuerdo a las simulaciones, está entre x y x Hz. En la siguiente tabla se puede ver el rango de frecuencias procesadas y permitidas por el sistema de adquisición de audio, en términos teóricos, experimentales y de las simulaciones. Así,
 
 
 
