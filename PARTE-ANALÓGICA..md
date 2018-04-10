@@ -1,12 +1,12 @@
 Esta etapa consta del dispositivo analógico que se encarga de adquirir, procesar y acondicionar la señal de audio del micrófono, así como también la señal de voltaje debido a los cambios que sufra el potenciómetro. Además, ambas señales pasaran por un dispositivo de protección que evitará salidas superiores a los 3 V; Las señales de salida deben estar entre 0 a 3 V, este es el rango que puede aceptar el "DEMOQE" sin que ocurra problemas ni daños permanentes.
 
-### DISEÑO
+# DISEÑO
 
 ## Sistema de Adquisición de la señal de audio
 
 El sistema de adquisición de la señal de audio consiste en el siguiente circuito:
 
-[[/Imagenes/Captura1.png]]
+[[/Imagenes/Captura1_1.png]]
 
 _Figura 1. Diseño del sistema de adquisición y procesamiento de la señal de audio_
 
@@ -14,7 +14,7 @@ De acuerdo a la figura 1, el sistema se compone básicamente de 5 bloques o etap
 
 Con el propósito de, en términos generales, estudiar y simular el sistema, se utilizó en el bloque azul una fuente sinusoidal con las características vistas en la figura 1. Sin embargo, este bloque en realidad tiene la siguiente estructura.
 
-[[/Imagenes/Captura2.png]]
+[[/Imagenes/Captura2_2.png]]
 
 _Figura 2. Micrófono con su resistencia de protección. Para "encender" el micrófono este debe venir alimentado a través de una resistencia, tal y como se muestra en la figura. Mientras más pequeña la resistencia, más grande será la señal del micrófono, para una resistencia de 2.4 k la amplitud promedio que se registró de la señal del micrófono fue de 100 mV aproximadamente_
 
@@ -24,8 +24,18 @@ Ahora bien, el bloque azul es entonces conectado al filtro pasa-alto del bloque 
 
 De acuerdo a la ecuación 1, la frecuencia de corte del filtro pasa-alto, con R = 10k y C = 100 nF, es de 159,15 Hz aproximadamente. La función de la etapa en cuestión es filtrar frecuencias por debajo de los 100 Hz, en especial la señal de ruido blanco de 60 Hz. Así, se decidió por utilizar los componentes anteriormente mencionados.
 
+Luego, el filtro pasa-altos es acoplada a un amplificador, bloque rojo de la figura 1, cuya configuración mostrada permite una amplificación de 11; es decir, para una señal de entrada "Vi" la salida "Vo" será, Vo = 11*Vi. El objetivo de esta etapa es amplificar, valga la redundancia, la señal de audio provista por el micrófono, puesto que esta señal es del orden de los mV.
 
+Finalmente, la última etapa consta de un filtro pasa-bajos cuya frecuencia de corte viene dada por la siguiente ecuación:
 
+[[/Imagenes/Captura4_4.png]]
+
+Dado que las resistencias tienen el mismo valor, al igual que los capacitores, la ecuación (2) se reduce a la ecuación (1). La frecuencia de corte, para R = 1k y C = 100n, fue de 1591.55 Hz. De acuerdo a experiencias anteriores (véase referencia 1), experimentalmente la frecuencia de corte es un poco más bajo que la teórica, y dado que lo que se necesita es procesar las frecuencias entre 100 y 1000 Hz, se escogieron los valores antes mencionados, para la construcción del filtro en cuestión.
+
+Ahora bien, para evitar excursiones negativas de la señal de voltaje, se decidió conectar los bloques naranja, rojo y verde de la figura 1 no a la tierra del sistema, sino a una "tierra virtual" de 1,5 V. La "tierra virtual" añadirá un voltaje de offset de 1,5 V, es decir el centro de la señal estará en este nivel de voltaje aproximadamente. La tierra virtual, tal y como se ve en la figura 1, consta de un divisor de voltaje conectado a un "buffer", esto último con el fin de evitar cargas parásitas al resto de las etapas o bloques.
+
+Por último, cabe destacar que los capacitores de 10 nF corresponden a capacitadores de "Bypass" cuyo objetivo es filtrar ruidos presentes en las fuentes de alimentación y que podrían afectar al resto de los bloques.
+ 
 ### COMPONENTES UTILIZADOS
 
 ### RESULTADOS/COMPORTAMIENTO DEL SISTEMA 
