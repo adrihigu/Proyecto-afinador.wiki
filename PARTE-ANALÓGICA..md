@@ -35,7 +35,25 @@ Dado que las resistencias tienen el mismo valor, al igual que los capacitores, l
 Ahora bien, para evitar excursiones negativas de la señal de voltaje, se decidió conectar los bloques naranja, rojo y verde de la figura 1 no a la tierra del sistema, sino a una "tierra virtual" de 1,5 V. La "tierra virtual" añadirá un voltaje de offset de 1,5 V, es decir el centro de la señal estará en este nivel de voltaje aproximadamente. La tierra virtual, tal y como se ve en la figura 1, consta de un divisor de voltaje conectado a un "buffer", esto último con el fin de evitar cargas parásitas al resto de las etapas o bloques.
 
 Por último, cabe destacar que los capacitores de 10 nF corresponden a capacitadores de "Bypass" cuyo objetivo es filtrar ruidos presentes en las fuentes de alimentación y que podrían afectar al resto de los bloques.
- 
+
+## Sistema de Adquisición de la señal de movimiento (Potenciómetro)
+
+Dentro de la interfaz de usuario habrá una barra definida como "referencia de tono", esta le permitirá al usuario definir el tono que desea alcanzar. Para manipularla se hace uso de un sensor de movimiento, en específico un potenciómetro. La configuración o el circuito utilizado para el sensor en cuestión es como sigue,
+
+[[/Imagenes/Captura5_5.png]]
+
+_Figura 3. Configuración del sistema de adquisición de la señal del potenciómetro._
+
+La configuración vista en la figura 3 es la de un simple divisor de voltaje cuya señal "Vout" viene determinada por la ecuación,
+
+[[/Imagenes/Captura6_6.png]]
+
+De acurdo a la ecuación 3, el voltaje de salida máximo, "Vout_max", se obtiene cuando R3 = 5k, así, Vout_max = 2,38 V. Mientras que, el voltaje de salida mínimo, "Vout_min", se logra si R3 = 0, por lo cual, Vout_min = 87,72 mV. Estos valores son aceptables, dada la limitación del rango de voltaje que puede aceptar el DEMOQE; recuerde que está entre 0 y 3 V.
+
+La señal "Vout" de la figura 3 variara, de acuerdo a los cambios en el potenciómetro, entre 0 y 2,4 V. Las variaciones de voltaje se traducirán en el posicionamiento de la barra de referencia, donde el máximo tono se obtendrá con "Vout_max" y el mínimo con "Vout_min".
+
+
+
 ### COMPONENTES UTILIZADOS
 
 ### RESULTADOS/COMPORTAMIENTO DEL SISTEMA 
