@@ -52,7 +52,15 @@ De acurdo a la ecuación 3, el voltaje de salida máximo, "Vout_max", se obtiene
 
 La señal "Vout" de la figura 3 variara, de acuerdo a los cambios en el potenciómetro, entre 0 y 2,4 V. Las variaciones de voltaje se traducirán en el posicionamiento de la barra de referencia, donde el máximo tono se obtendrá con "Vout_max" y el mínimo con "Vout_min".
 
+## Sistema de Protección
 
+Finalmente, las señales de salida de los sistemas de adquisición previamente mostrados, se conectan a un circuito de protección, cuya estructura se muestra a continuación:
+
+[[/Imagenes/Captura7.png]]
+
+_Figura 4. Sistema de protección. A V1 se conecta la salida del sistema de adquisición de audio y a V2 la del sistema de adquisición de la señal del potenciómetro._
+
+Básicamente, el circuito mostrado en la figura 4 es un "buffer", en el cual los diodos zener tienen un "voltaje de rodilla" de 3 V. Por tal motivo, para una señal de salida de 3 V o mas los diodos se activaran y se drenará a tierra la señal. Así, se evitará que entren al módulo "DEMOQE" voltajes de más de 3 V lo cual podría dañarlo permanentemente.
 
 ### COMPONENTES UTILIZADOS
 
