@@ -4,7 +4,7 @@ En esta sección abordamos los aspectos relacionados a la programación del mód
 
 El microprocesador DEMOQE fue programado a partir de esta herramienta, y juega un papel fundamental en la etapa de muestreo y cuantización de las señales analógicas provenientes de cada canal de adquisición. Además, realiza la codificación de dichos datos para la transmisión por puerto serial a una computadora.
 
-![](https://ibb.co/cAzc1c)
+![](https://image.ibb.co/dS8FnH/Protocolo.png)
 
 _**Figura 1.** Formato del protocolo_
 
@@ -33,6 +33,7 @@ Dado que está hecho en Java con programación orientada a objetos, para hacer u
 En la parte principal del programa, se procesan los datos solo cuando el buffer que contiene los valores del primer canal analógico alcanza el número de muestras especificadas. Luego, se llama dicho al método “getPitch()” introduciendo como parámetro el arreglo de datos, devolviendo un objeto “PitchDetectionResult”. Este a su vez posee un método que devuelve la frecuencia captada en una variable float, que es guardada en una lista para su visualización en la interfaz de usuario. Finalmente, la lista con los valores de la señal del micrófono es borrada.
 
 Los elementos más importantes de la **interfaz de usuario** son: 
+
 El gráfico de barras verticales que se desplaza a medida que se detectan nuevos tonos. Cada rectángulo representa la altura musical del tono, donde el más reciente aparece a la derecha con su nombre y una barra horizontal a lo largo de la ventana.
 
 La(s) barra(s) horizontales de referencia de acuerdo al modo de operación. En modo dinámico, hay sólo una barra en movimiento que se actualiza en tiempo real, mientras que en modo estático esta se mantiene constante mientras ocurre la detección de tono. El valor de la referencia se fija como el promedio de las medidas del segundo canal analógico con el fin de reducir los efectos del ruido sobre la señal potenciómetro. En modo afinador para guitarra o violín, se muestran simultáneamente los tonos de referencia asociados a la afinación de las cuerdas de cada instrumento. Estas son de color azul para diferenciarlas del tono captado, además, para estas el nombre de los tonos aparece a la derecha.
