@@ -123,7 +123,7 @@ De acuerdo a la figura 10, Tanto V1 como V2 se conectan al DEMOQE, pero no a cua
 
 Finalmente, se presente el montaje final en físico del componente analógico del afinador,
 
-[[/Imagenes/Captura16.png]]
+[[/Imagenes/Captura16_1.png]]
 
 **_Figura 12. Montaje final físico de la etapa analógica. En el cuadro naranja, el micrófono con su resistencia de protección más el filtro pasa-altos; en el bloque rojo, la etapa de amplificación; en el bloque verde, el filtro pasa-bajos; en el bloque blanco, la tierra virtual; en el bloque amarillo, el sistema del potenciómetro; en el bloque rosa, el sistema de protección y en el bloque azul, la conexión al DEMOQE._**
 
@@ -135,12 +135,12 @@ Finalmente, se presente el montaje final en físico del componente analógico de
 
 [[/Imagenes/Captura15.png]]
 
-Figura 14. Acercamiento a las etapas de adquisición de audio (cuadro verde) y al sistema de protección (cuadro amarillo)
+**_Figura 14. Acercamiento a las etapas de adquisición de audio (cuadro verde) y al sistema de protección (cuadro amarillo)_**
 
 
 [[/Imagenes/Captura18.png]]
 
-Figura 15. Acercamiento al sistema del potenciómetro.
+**_Figura 15. Acercamiento al sistema del potenciómetro._**
 
 
 # REFERENCIAS
