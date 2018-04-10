@@ -1,6 +1,6 @@
 En esta sección abordamos los aspectos relacionados a la programación del módulo DEMOQE, así como el desarrollo del proyecto en Processing, explicando las soluciones implementadas para cubrir los requerimientos técnicos necesarios para la entrega y que caracterizan la versión actual.
 
-**Programación en CodeWarrior**
+# **Programación en CodeWarrior**
 
 El microprocesador DEMOQE fue programado a partir de esta herramienta, y juega un papel fundamental en la etapa de muestreo y cuantización de las señales analógicas provenientes de cada canal de adquisición. Además, realiza la codificación de dichos datos para la transmisión por puerto serial a una computadora.
 
@@ -16,7 +16,7 @@ Sin embargo, solo fue posible muestrear a la frecuencia de 3640.89, esto es debi
 
 Por otro lado, la cuantización se hizo en 12 bits para ambos canales de adquisición, esto es, 4095 niveles de decisión.
 
-**Programación en Processing**
+# **Programación en Processing**
 	
 Elegimos este entorno de programación debido a que posee herramientas ya implementadas y  fáciles de aprender para realizar la interfaz de usuario. Además, gracias a su compatibilidad con Java, nos dio la oportunidad de desarrollar una buena solución para parte pesada del procesamiento de los datos sin tener que recurrir a la ejecución conjunta de otros programas de cálculo, tales como MatLab, para llevar a cabo esta tarea en tiempo real.
 
@@ -41,7 +41,7 @@ La(s) barra(s) horizontales de referencia de acuerdo al modo de operación. En m
 Por último, en la esquina superior derecha se tiene un mensaje que indica si se está por debajo, por encima o en la nota de referencia. A la izquierda, se indica el tono actual de la referencia y el detectado, así como el modo de operación y el mensaje “(PAUSA)” si se presiona la barra espaciadora o el cuarto pulsador del DEMOQE. Cuando el sistema está en pausa, no se ejecuta la detección del tono ni se actualiza la interfaz de usuario.
 
 
-**Referencias**
+### **Referencias**
 
 1. [A Real-Time Audio Processing Framework in Java (University College Ghent, School of Arts. University Ghent, IPEM.)](https://github.com/JorenSix/TarsosDSP)
 
