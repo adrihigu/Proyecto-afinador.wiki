@@ -2,8 +2,6 @@ En el presente proyecto implementamos un afinador que indica de forma continua y
 
 Se muestran en pantalla un gráfico de barras que se desplaza a medida que son captados nuevos sonidos, así como una barra horizontal que varía su altura de acuerdo a la medida en ese instante. Además, la interfaz le indica al usuario si está por encima, por debajo o en la nota que este fija como referencia, también mediante una barra horizontal cuya altura depende de la rotación del potenciómetro.
 
-FOTO: INTERFACE DINÁMICA
-
 Posee cuatro principales funcionalidades o modos de operación que pueden ser controladas a partir de los pulsadores del microprocesador DEMOQE que fue utilizado para la implementación. Se describen a continuación.
 
 - _Modo dinámico:_ inicia en este modo por defecto. Aquí el usuario puede variar libremente el tono de referencia con la detección de tono en tiempo real.
@@ -11,9 +9,6 @@ Posee cuatro principales funcionalidades o modos de operación que pueden ser co
 - _Afinador para guitarra:_ se enciende y apaga en el segundo botón. Muestra en pantalla seis tonos de referencia, que corresponden al sonido natural de las cuerdas de una guitarra afinado.
 - _Afinador para violín:_ se enciende y apaga en el tercer botón. Muestra en pantalla cuatro tonos de referencia, que corresponden al sonido natural de las cuerdas de un violín afinado.
 - _Pausa:_ es posible detener el procesamiento de los datos y mantener la imagen de la interfaz de usuario fija para su visualización pulsando el cuarto botón del DEMOQE o presionando la barra espaciadora del teclado.
-
-FOTO: AFINADOR GUITARRA
-
 
 **Actividades del Proyecto**
 
@@ -31,7 +26,7 @@ FOTO: AFINADOR GUITARRA
 
 **Cronograma de Actividades**
 
-FOTO: TABLA CRONOGRAMA
+![](https://image.ibb.co/eZObBc/Cronograma.png)
 
 **Referencias**
 - [Voice Tuner and its Effects (Nitin Sitaraman, Emmanuel Denloye)](https://people.ece.cornell.edu/land/courses/ece4760/FinalProjects/s2009/ns325_eod2/ns325_eod2/index.html)
