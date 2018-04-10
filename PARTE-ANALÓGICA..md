@@ -66,11 +66,11 @@ Finalmente, las señales de salida de los sistemas de adquisición previamente m
 
 Básicamente, el circuito mostrado en la figura 4 es un "buffer", en el cual los diodos zener tienen un "voltaje de rodilla" de 3 V. Por tal motivo, para una señal de salida de 3 V o mas los diodos se activaran y se drenará a tierra la señal. Así, se evitará que entren al módulo "DEMOQE" voltajes de más de 3 V lo cual podría dañarlo permanentemente.
 
-### COMPONENTES UTILIZADOS
+# COMPONENTES UTILIZADOS
 
 Para la tierra virtual y el filtro pasa-bajos se utilizó un operacional LM-358N, el cual posee un amplio ancho de banda y es ideal para aplicaciones de sonido. Mientras que, para el bloque de amplificación y el sistema de protección se usó el LM-324N; ideal para amplificaciones. Ambos operacionales permiten operarlos con una alimentación de 3 V y 0, sin presentar problemas de funcionamiento; se recuerda que los operacionales no tendrán como salida voltajes mayores o menores a sus voltajes de alimentación. En cuanto a los sensores, se hizo uso de un micrófono "electret" y un potenciómetro normal de perilla. Más adelante, se encuentran los "data-sheets" de los operacionales y los sensores.
 
-### RESULTADOS/COMPORTAMIENTO DEL SISTEMA 
+# RESULTADOS/COMPORTAMIENTO DEL SISTEMA 
 
 De acuerdo a las simulaciones, la respuesta en frecuencia del sistema de adquisición de audio se presenta en las siguientes figuras,
 
@@ -105,15 +105,50 @@ Ahora bien, para el sistema del potenciómetro, la señal de trabajo, tanto en l
 **_Figura 9. Respuesta, simulada, del sistema del potenciómetro, como se puede ver esta varia entre 87,72 mV y 2,4 V aproximadamente, igual a los valores teóricos._**
 
 
-### DIAGRAMA DE BLOQUES/MONTAJE FINAL DEL SISTEMA
+# DIAGRAMA DE BLOQUES/MONTAJE FINAL DEL SISTEMA
+
+En resumen el sistema descrito anteriormente se puede resumir en el siguiente diagrama de bloques,
+
+[[/Imagenes/Captura13.png]]
+
+**_Figura 10. Diagrama de bloques del sistema descrito previamente, La salida V1 corresponde al sistema de audio y V2 al sistema del potenciómetro._**
 
 
-- Responsable: Jorge Garrido
-- Explicación: seleccion de los integrados, voltajes usados (de los filtros y el DEMOQE), capacitores de Bypass
-- Circuitos de protección y regulación (con diagrama circuital)
-- Descripción de los sensores
-  - Microfono: funcionamiento, acondicionamiento, caracterización y pruebas realizadas (tablas?)
-  - Potenciómetro: funcionamiento, acondicionamiento (Res. protección), extremos de voltaje medidos
-- Componentes utilizados por etapa y valores reales esperados
-- Problemas durante
-- REFERENCIAS
+De acuerdo a la figura 10, Tanto V1 como V2 se conectan al DEMOQE, pero no a cualquier puerto. V1 se conecta al puerto PTA0 y V2 al puerto PTA1. La ubicación de estos puertos, y el resto que componen al módulo, se puede ver a continuación,
+
+[[/Imagenes/Captura14.png]]
+
+**_Figura 11. Configuración de pines del conector del cable plano proveniente del DEMOQE128. Los puertos usados fueron PTA0 (pin 14), PTA1 (pin 16) y tierra del sistema (pin 3). Estos pines se programaran de tal forma que puedan adquirir y procesar las señales que les llegan (veáse sección de programación)_**
+
+
+Finalmente, se presente el montaje final en físico del componente analógico del afinador,
+
+[[/Imagenes/Captura16.png]]
+
+**_Figura 12. Montaje final físico de la etapa analógica. En el cuadro naranja, el micrófono con su resistencia de protección más el filtro pasa-altos; en el bloque rojo, la etapa de amplificación; en el bloque verde, el filtro pasa-bajos; en el bloque blanco, la tierra virtual; en el bloque amarillo, el sistema del potenciómetro; en el bloque rosa, el sistema de protección y en el bloque azul, la conexión al DEMOQE._**
+
+
+[[/Imagenes/Captura16.jpg]]
+
+**_Figura 13. Montaje de la etapa analógica del afinador. Los cables naranja indican conexión a la fuente de alimentación de 5 V; Los cables negros indican conexión a tierra y tierra virtual; los cables verdes indican conexiones entre componentes y los cables rojos, conexión al DEMOQE._**
+
+
+[[/Imagenes/Captura15.png]]
+
+Figura 14. Acercamiento a las etapas de adquisición de audio (cuadro verde) y al sistema de protección (cuadro amarillo)
+
+
+[[/Imagenes/Captura18.png]]
+
+Figura 15. Acercamiento al sistema del potenciómetro.
+
+
+# REFERENCIAS
+
+* Configuración de pines-DEMOQE128. http://wikitronica.labc.usb.ve/index.php/Configuraci%C3%B3n_de_pines-DEMOQE128
+
+* Voice Tuner and its Effects. Nitin Sitaraman, Emmanuel Denloye. 
+  https://people.ece.cornell.edu/land/courses/ece4760/FinalProjects/s2009/ns325_eod2/ns325_eod2/index.html
+
+* 
+
