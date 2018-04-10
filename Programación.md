@@ -30,7 +30,7 @@ La **etapa de procesamiento** está asociada a la detección de la frecuencia fu
 
 Dado que está hecho en Java con programación orientada a objetos, para hacer uso del algoritmo es necesario crear un objeto de la clase “PitchDetector” que implementa el método en cuestión. Dicha clase tiene como parámetros de inicialización la frecuencia de muestreo y la cantidad de muestras del arreglo de datos, en este caso 3640.89Hz y 512 muestras, respectivamente.
 
-En la parte principal del programa, se procesan los datos solo cuando el buffer que contiene los valores del primer canal analógico alcanza el número de muestras especificadas. Luego, se llama dicho al método “getPitch()” introduciendo como parámetro el arreglo de datos, devolviendo un objeto “PitchDetectionResult”. Este a su vez posee un método que devuelve la frecuencia captada en una variable float, que es guardada en una lista para su visualización en la interfaz de usuario. Finalmente, la lista con los valores de la señal del micrófono es borrada.
+En la parte principal del programa, se procesan los datos solo cuando el buffer que contiene los valores del primer canal analógico alcanza el número de muestras especificadas. Luego, se llama al método “getPitch()” introduciendo como parámetro el arreglo de datos, devolviendo un objeto “PitchDetectionResult”. Este a su vez posee un método que devuelve la frecuencia captada en una variable float, que es guardada en una lista para su visualización en la interfaz de usuario. Finalmente, la lista con los valores de la señal del micrófono es borrada.
 
 Los elementos más importantes de la **interfaz de usuario** son: 
 
