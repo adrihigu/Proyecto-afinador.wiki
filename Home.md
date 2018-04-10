@@ -10,7 +10,7 @@ Posee cuatro principales funcionalidades o modos de operación que pueden ser co
 - _Afinador para violín:_ se enciende y apaga en el tercer botón. Muestra en pantalla cuatro tonos de referencia, que corresponden al sonido natural de las cuerdas de un violín afinado.
 - _Pausa:_ es posible detener el procesamiento de los datos y mantener la imagen de la interfaz de usuario fija para su visualización pulsando el cuarto botón del DEMOQE o presionando la barra espaciadora del teclado.
 
-**Actividades del Proyecto**
+## **Actividades del Proyecto**
 
 1. Cálculo y selección de parámetros de diseño pertinentes para la implementación del proyecto.
 2. Caracterización de los sensores analógicos a utilizar: Micrófono y potenciómetro.
@@ -24,11 +24,11 @@ Posee cuatro principales funcionalidades o modos de operación que pueden ser co
 10. Ejecución de pruebas, calibración de sensores y corrección de errores. [Requiere (9)]
 11. Demostración de la respuesta del sistema, para una entrada en específico del usuario y presentación final. [Requiere (10)]
 
-**Cronograma de Actividades**
+## **Cronograma de Actividades**
 
 ![](https://image.ibb.co/eZObBc/Cronograma.png)
 
-**Referencias**
+### **Referencias**
 - [Voice Tuner and its Effects (Nitin Sitaraman, Emmanuel Denloye)](https://people.ece.cornell.edu/land/courses/ece4760/FinalProjects/s2009/ns325_eod2/ns325_eod2/index.html)
 - [Transmisión de la Voz](http://elastixtech.com/fundamentos-de-telefonia/transmision-de-la-voz/)
 - [Frecuencia de las notas musicales](http://latecladeescape.com/h/2015/08/frecuencia-de-las-notas-musicales)
