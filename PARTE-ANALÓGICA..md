@@ -150,5 +150,12 @@ Finalmente, se presente el montaje final en físico del componente analógico de
 * Voice Tuner and its Effects. Nitin Sitaraman, Emmanuel Denloye. 
   https://people.ece.cornell.edu/land/courses/ece4760/FinalProjects/s2009/ns325_eod2/ns325_eod2/index.html
 
-* 
+* [Data-sheet del LM324N](https://github.com/adrihigu/Proyecto-afinador/blob/master/Documentaci%C3%B3n/Parte%20anal%C3%B3gica/LM324N.pdf)
 
+* [Data-sheet del LM358N](https://github.com/adrihigu/Proyecto-afinador/blob/master/Documentaci%C3%B3n/Parte%20anal%C3%B3gica/lm158-n.pdf)
+
+* [Data-sheet del micrófono electret](https://github.com/adrihigu/Proyecto-afinador/blob/master/Documentaci%C3%B3n/Parte%20anal%C3%B3gica/CEM-C9745JAD462P2.54R.pdf)
+
+* [Simulación del sistema de adquisición de audio](https://github.com/adrihigu/Proyecto-afinador/blob/master/Documentaci%C3%B3n/Parte%20anal%C3%B3gica/Dise%C3%B1o_Final_Higuerey_Garrido.ms13)
+
+* [Simulación sistema del potenciómetro](https://github.com/adrihigu/Proyecto-afinador/blob/master/Documentaci%C3%B3n/Parte%20anal%C3%B3gica/Dise%C3%B1o_sensor_potenciometro_Higuerey_Garrido.ms13)
