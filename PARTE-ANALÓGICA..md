@@ -84,7 +84,11 @@ Figura 7. Frecuencia de corte superior del sistema de adquisición de audio. Fre
 
 Como se pudo ver en las figuras previas, la respuesta en frecuencia, de acuerdo a las simulaciones, está entre x y x Hz. En la siguiente tabla se puede ver el rango de frecuencias procesadas y permitidas por el sistema de adquisición de audio, en términos teóricos, experimentales y de las simulaciones. Así,
 
+[[/Imagenes/Captura12.png]]
 
+Figura 8. Respuesta en frecuencia del sistema de adquisición de audio en términos teóricos, experimentales, y de las simulaciones.
+
+Como se puede ver de la figura 8, si bien el error presente es algo considerable, este no tiene mucha importancia, puesto que el sistema hace lo que se le pide; procesar y adquirir frecuencias entre 100 y 1000 Hz. Se concluye entonces que el sistema en cuestión es "aceptable", viable y cumple satisfactoriamente el objetivo que persigue.
 
 
 - Responsable: Jorge Garrido
