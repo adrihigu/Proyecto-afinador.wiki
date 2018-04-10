@@ -2,4 +2,8 @@ De los resultados obtenidos, observamos que el máximo tono al cual el afinador 
 
 Además, el objetivo de procesamiento en tiempo real fue alcanzado, manteniendo el equilibrio entre cantidad de datos analizados para una detección de mayor exactitud y la tasa de actualización del tono captado.
 
-Finalmente, se ha comprobado que la determinación de la frecuencia mediante el algoritmo usado es bastante exacta. Es posible explotar ese hecho para mejorar el afinador musical que hemos presentado, por ejemplo, agregando tres niveles de decisión para cada tono correspondientes a estar un poco por encima, un poco por debajo y en el centro de un tono en particular. 
+Cabe destacar que la sensibilidad del micrófono es menor a la deseada, mas es suficiente para realizar las pruebas correctamente a un volumen tolerable por los presentes en el laboratorio.
+
+Al introducir múltiples tonos como entrada al micrófono, el sistema eventualmente detecta el de mayor presencia o componente armónica, o simplemente no es capaz de hacer una medida consistente.
+
+Finalmente, se ha comprobado que la determinación de la frecuencia mediante el algoritmo usado es bastante exacta. Es posible explotar ese hecho para mejorar el afinador musical que hemos presentado, por ejemplo, agregando tres niveles de decisión para cada tono correspondientes a estar un poco por encima, un poco por debajo y en el centro de un tono en particular.
