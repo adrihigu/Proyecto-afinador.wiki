@@ -8,7 +8,8 @@ El sistema de adquisición de la señal de audio consiste en el siguiente circui
 
 [[/Imagenes/Captura1_1.png]]
 
-_Figura 1. Diseño del sistema de adquisición y procesamiento de la señal de audio_
+**_Figura 1. Diseño del sistema de adquisición y procesamiento de la señal de audio_**
+
 
 De acuerdo a la figura 1, el sistema se compone básicamente de 5 bloques o etapas, el bloque azul consta del micrófono y su resistencia de protección; el bloque naranja consta del filtro pasa alto de primer orden; el bloque rojo representa un amplificador de señal de voltaje; el bloque verde es el filtro pasa-bajo, "sallen key", de segundo orden; y el bloque morado es la tierra virtual.
 
@@ -16,7 +17,8 @@ Con el propósito de, en términos generales, estudiar y simular el sistema, se 
 
 [[/Imagenes/Captura2_2.png]]
 
-_Figura 2. Micrófono con su resistencia de protección. Para "encender" el micrófono este debe venir alimentado a través de una resistencia, tal y como se muestra en la figura. Mientras más pequeña la resistencia, más grande será la señal del micrófono, para una resistencia de 2.4 k la amplitud promedio que se registró de la señal del micrófono fue de 100 mV aproximadamente_
+**_Figura 2. Micrófono con su resistencia de protección. Para "encender" el micrófono este debe venir alimentado a través de una resistencia, tal y como se muestra en la figura. Mientras más pequeña la resistencia, más grande será la señal del micrófono, para una resistencia de 2.4 k la amplitud promedio que se registró de la señal del micrófono fue de 100 mV aproximadamente_**
+
 
 Ahora bien, el bloque azul es entonces conectado al filtro pasa-alto del bloque naranja de la figura 1. La frecuencia de corte de de este filtro viene dada por la siguiente ecuación,
 
@@ -42,7 +44,8 @@ Dentro de la interfaz de usuario habrá una barra definida como "referencia de t
 
 [[/Imagenes/Captura5_5.png]]
 
-_Figura 3. Configuración del sistema de adquisición de la señal del potenciómetro._
+**_Figura 3. Configuración del sistema de adquisición de la señal del potenciómetro._**
+
 
 La configuración vista en la figura 3 es la de un simple divisor de voltaje cuya señal "Vout" viene determinada por la ecuación,
 
@@ -58,7 +61,8 @@ Finalmente, las señales de salida de los sistemas de adquisición previamente m
 
 [[/Imagenes/Captura7_7.png]]
 
-_Figura 4. Sistema de protección. A V1 se conecta la salida del sistema de adquisición de audio y a V2 la del sistema de adquisición de la señal del potenciómetro._
+**_Figura 4. Sistema de protección. A V1 se conecta la salida del sistema de adquisición de audio y a V2 la del sistema de adquisición de la señal del potenciómetro._**
+
 
 Básicamente, el circuito mostrado en la figura 4 es un "buffer", en el cual los diodos zener tienen un "voltaje de rodilla" de 3 V. Por tal motivo, para una señal de salida de 3 V o mas los diodos se activaran y se drenará a tierra la señal. Así, se evitará que entren al módulo "DEMOQE" voltajes de más de 3 V lo cual podría dañarlo permanentemente.
 
@@ -72,29 +76,34 @@ De acuerdo a las simulaciones, la respuesta en frecuencia del sistema de adquisi
 
 [[/Imagenes/Captura8.png]]
 
-Figura 5. Frecuencia de corte inferior del sistema de adquisición de audio. Frecuencia a 3 dB.
+**_Figura 5. Frecuencia de corte inferior del sistema de adquisición de audio. Frecuencia a 3 dB._**
+
 
 [[/Imagenes/Captura9.png]]
 
-Figura 6. Respuesta en frecuencia del sistema de adquisición de audio. Amplitud en dB del rango de frecuencias que pasan del filtro; es decir, las frecuencias a trabajar.
+**_Figura 6. Respuesta en frecuencia del sistema de adquisición de audio. Amplitud en dB del rango de frecuencias que pasan del filtro; es decir, las frecuencias a trabajar._**
+
 
 [[/Imagenes/Captura10.png]]
 
-Figura 7. Frecuencia de corte superior del sistema de adquisición de audio. Frecuencia a 3 dB.
+**_Figura 7. Frecuencia de corte superior del sistema de adquisición de audio. Frecuencia a 3 dB._**
 
-Como se pudo ver en las figuras previas, la respuesta en frecuencia, de acuerdo a las simulaciones, está entre x y x Hz. En la siguiente tabla se puede ver el rango de frecuencias procesadas y permitidas por el sistema de adquisición de audio, en términos teóricos, experimentales y de las simulaciones. Así,
+
+Como se pudo ver en las figuras previas, la respuesta en frecuencia, de acuerdo a las simulaciones, está entre 113,97 Hz y 1359 Hz. En la siguiente tabla se puede ver el rango de frecuencias procesadas y permitidas por el sistema de adquisición de audio, en términos teóricos, experimentales y de las simulaciones. Así,
 
 [[/Imagenes/Captura12.png]]
 
-Figura 8. Respuesta en frecuencia del sistema de adquisición de audio en términos teóricos, experimentales, y de las simulaciones.
+**_Figura 8. Respuesta en frecuencia del sistema de adquisición de audio en términos teóricos, experimentales y de las simulaciones._**
 
-Como se puede ver de la figura 8, si bien el error presente es algo considerable, este no tiene mucha importancia, puesto que el sistema hace lo que se le pide; procesar y adquirir frecuencias entre 100 y 1000 Hz. Se concluye entonces que el sistema en cuestión es "aceptable", viable y cumple satisfactoriamente el objetivo que persigue.
+
+Como se puede ver de la figura 8, si bien el error presente es algo considerable, este no tiene mucha importancia, puesto que el sistema hace lo que se le pide; procesar y adquirir una amplia gama de frecuencias entre 100 y 1000 Hz. Se concluye entonces que el sistema en cuestión es "aceptable", viable y cumple satisfactoriamente el objetivo que persigue.
 
 Ahora bien, para el sistema del potenciómetro, la señal de trabajo, tanto en la teoría como en las simulaciones, está entre 87,72 mV y 2,4 V. En cambio, experimentalmente se encontró que la señal en cuestión se encuentra entre los 0 y 2 V. Se puede concluir entonces que, el error es despreciable y el sistema ofrece un rango ideal de voltaje, tal que se pueda programar cómodamente la "barra de referencias", de forma que esta pueda abarcar una amplia gama de tonos.
 
 [[/Imagenes/Captura11.png]]
 
-Figura 9. Respuesta, simulada, del sistema del potenciómetro, como se puede ver esta varia entre 87,72 mV y 2,4 V aproximadamente, igual a los valores teóricos.
+**_Figura 9. Respuesta, simulada, del sistema del potenciómetro, como se puede ver esta varia entre 87,72 mV y 2,4 V aproximadamente, igual a los valores teóricos._**
+
 
 ### DIAGRAMA DE BLOQUES/MONTAJE FINAL DEL SISTEMA
 
