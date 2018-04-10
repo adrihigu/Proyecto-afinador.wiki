@@ -1,7 +1,5 @@
-- Expectativas vs Realidad
-  - BW superior al esperado
-  - Objetivo de procesamiento en tiempo real logrado
-  - Resultados aceptables
-- Se puede mejorar...
-  - conversión de la señal del potenciometro sin ruido añadiendo filtro pasa bajos con frecuencia de corte pequeña
-  - la precisión en la lectura incluyendo niveles adicionales por tono
+De los resultados obtenidos, observamos que el máximo tono al cual el afinador opera adecuadamente es La6, equivalente a 1720 Hz en frecuencia, lo que corresponde al ancho de banda efectivo del sistema. Por otro lado, el mínimo probado fue un La2, que corresponde a 220 Hz en frecuencia, logrando eliminar la banda de ruido de 60Hz exitosamente. Así, la versión actual del proyecto tiene un rango de operación que cubre el espectro típico de la voz humana, tal como se planteó desde el anteproyecto, y brinda soporte a otros instrumentos que producen sonidos de mayor frecuencia, por ejemplo, el violín o incluso la flauta. 
+
+Además, el objetivo de procesamiento en tiempo real fue alcanzado, manteniendo el equilibrio entre cantidad de datos analizados para una detección de mayor exactitud y la tasa de actualización del tono captado.
+
+Finalmente, se ha comprobado que la determinación de la frecuencia mediante el algoritmo usado es bastante exacta. Es posible explotar ese hecho para mejorar el afinador musical que hemos presentado, por ejemplo, agregando tres niveles de decisión para cada tono correspondientes a estar un poco por encima, un poco por debajo y en el centro de un tono en particular. 
