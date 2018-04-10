@@ -56,13 +56,15 @@ La señal "Vout" de la figura 3 variara, de acuerdo a los cambios en el potenci�
 
 Finalmente, las señales de salida de los sistemas de adquisición previamente mostrados, se conectan a un circuito de protección, cuya estructura se muestra a continuación:
 
-[[/Imagenes/Captura7.png]]
+[[/Imagenes/Captura7_7.png]]
 
 _Figura 4. Sistema de protección. A V1 se conecta la salida del sistema de adquisición de audio y a V2 la del sistema de adquisición de la señal del potenciómetro._
 
 Básicamente, el circuito mostrado en la figura 4 es un "buffer", en el cual los diodos zener tienen un "voltaje de rodilla" de 3 V. Por tal motivo, para una señal de salida de 3 V o mas los diodos se activaran y se drenará a tierra la señal. Así, se evitará que entren al módulo "DEMOQE" voltajes de más de 3 V lo cual podría dañarlo permanentemente.
 
 ### COMPONENTES UTILIZADOS
+
+Pa
 
 ### RESULTADOS/COMPORTAMIENTO DEL SISTEMA 
 
