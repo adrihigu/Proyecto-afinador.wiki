@@ -1,3 +1,5 @@
+# Introducción
+
 En el presente proyecto implementamos un afinador que indica de forma continua y con un buen grado de precisión, el tono musical que recibe de un micrófono.  Así mismo, el usuario es capaz de seleccionar manualmente el tono musical deseado mediante un potenciómetro rotativo que hace las veces de un “dimmer”.
 
 Se muestran en pantalla un gráfico de barras que se desplaza a medida que son captados nuevos sonidos, así como una barra horizontal que varía su altura de acuerdo a la medida en ese instante. Además, la interfaz le indica al usuario si está por encima, por debajo o en la nota que este fija como referencia, también mediante una barra horizontal cuya altura depende de la rotación del potenciómetro.
