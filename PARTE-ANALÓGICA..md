@@ -90,6 +90,14 @@ Figura 8. Respuesta en frecuencia del sistema de adquisición de audio en térmi
 
 Como se puede ver de la figura 8, si bien el error presente es algo considerable, este no tiene mucha importancia, puesto que el sistema hace lo que se le pide; procesar y adquirir frecuencias entre 100 y 1000 Hz. Se concluye entonces que el sistema en cuestión es "aceptable", viable y cumple satisfactoriamente el objetivo que persigue.
 
+Ahora bien, para el sistema del potenciómetro, la señal de trabajo, tanto en la teoría como en las simulaciones, está entre 87,72 mV y 2,4 V. En cambio, experimentalmente se encontró que la señal en cuestión se encuentra entre los 0 y 2 V. Se puede concluir entonces que, el error es despreciable y el sistema ofrece un rango ideal de voltaje, tal que se pueda programar cómodamente la "barra de referencias", de forma que esta pueda abarcar una amplia gama de tonos.
+
+[[/Imagenes/Captura11.png]]
+
+Figura 9. Respuesta, simulada, del sistema del potenciómetro, como se puede ver esta varia entre 87,72 mV y 2,4 V aproximadamente, igual a los valores teóricos.
+
+### DIAGRAMA DE BLOQUES/MONTAJE FINAL DEL SISTEMA
+
 
 - Responsable: Jorge Garrido
 - Explicación: seleccion de los integrados, voltajes usados (de los filtros y el DEMOQE), capacitores de Bypass
