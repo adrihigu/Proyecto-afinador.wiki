@@ -64,15 +64,39 @@ Básicamente, el circuito mostrado en la figura 4 es un "buffer", en el cual los
 
 ### COMPONENTES UTILIZADOS
 
-Pa
+Para la tierra virtual y el filtro pasa-bajos se utilizó un operacional LM-358N, el cual posee un amplio ancho de banda y es ideal para aplicaciones de sonido. Mientras que, para el bloque de amplificación y el sistema de protección se usó el LM-324N; ideal para amplificaciones. Ambos operacionales permiten operarlos con una alimentación de 3 V y 0, sin presentar problemas de funcionamiento; se recuerda que los operacionales no tendrán como salida voltajes mayores o menores a sus voltajes de alimentación. En cuanto a los sensores, se hizo uso de un micrófono "electret" y un potenciómetro normal de perilla. Más adelante, se encuentran los "data-sheets" de los operacionales y los sensores.
 
 ### RESULTADOS/COMPORTAMIENTO DEL SISTEMA 
 
+De acuerdo a las simulaciones, la respuesta en frecuencia del sistema de adquisición de audio se presenta en las siguientes figuras,
 
+[[/Imagenes/Captura8.png]]
 
+Figura 5. Frecuencia de corte inferior del sistema de adquisición de audio. Frecuencia a 3 dB.
 
+[[/Imagenes/Captura9.png]]
 
+Figura 6. Respuesta en frecuencia del sistema de adquisición de audio. Amplitud en dB del rango de frecuencias que pasan del filtro; es decir, las frecuencias a trabajar.
 
+[[/Imagenes/Captura10.png]]
+
+Figura 7. Frecuencia de corte superior del sistema de adquisición de audio. Frecuencia a 3 dB.
+
+Como se pudo ver en las figuras previas, la respuesta en frecuencia, de acuerdo a las simulaciones, está entre x y x Hz. En la siguiente tabla se puede ver el rango de frecuencias procesadas y permitidas por el sistema de adquisición de audio, en términos teóricos, experimentales y de las simulaciones. Así,
+
+[[/Imagenes/Captura12.png]]
+
+Figura 8. Respuesta en frecuencia del sistema de adquisición de audio en términos teóricos, experimentales, y de las simulaciones.
+
+Como se puede ver de la figura 8, si bien el error presente es algo considerable, este no tiene mucha importancia, puesto que el sistema hace lo que se le pide; procesar y adquirir frecuencias entre 100 y 1000 Hz. Se concluye entonces que el sistema en cuestión es "aceptable", viable y cumple satisfactoriamente el objetivo que persigue.
+
+Ahora bien, para el sistema del potenciómetro, la señal de trabajo, tanto en la teoría como en las simulaciones, está entre 87,72 mV y 2,4 V. En cambio, experimentalmente se encontró que la señal en cuestión se encuentra entre los 0 y 2 V. Se puede concluir entonces que, el error es despreciable y el sistema ofrece un rango ideal de voltaje, tal que se pueda programar cómodamente la "barra de referencias", de forma que esta pueda abarcar una amplia gama de tonos.
+
+[[/Imagenes/Captura11.png]]
+
+Figura 9. Respuesta, simulada, del sistema del potenciómetro, como se puede ver esta varia entre 87,72 mV y 2,4 V aproximadamente, igual a los valores teóricos.
+
+### DIAGRAMA DE BLOQUES/MONTAJE FINAL DEL SISTEMA
 
 
 - Responsable: Jorge Garrido
