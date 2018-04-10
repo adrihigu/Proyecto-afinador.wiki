@@ -64,7 +64,7 @@ Básicamente, el circuito mostrado en la figura 4 es un "buffer", en el cual los
 
 ### COMPONENTES UTILIZADOS
 
-Pa
+Para la tierra virtual y el filtro pasa-bajos se utilizó un operacional LM-358N, el cual posee un amplio ancho de banda y es ideal para aplicaciones de sonido. Mientras que, para el bloque de amplificación y el sistema de protección se usó el LM-324N; ideal para amplificaciones. Ambos operacionales permiten operarlos con una alimentación de 3 V y 0, sin presentar problemas de funcionamiento; se recuerda que los operacionales no tendrán como salida voltajes mayores o menores a sus voltajes de alimentación. En cuanto a los sensores, se hizo uso de un micrófono "electret" y un potenciómetro normal de perilla. Más adelante, se encuentran los "data-sheets" de los operacionales y los sensores.
 
 ### RESULTADOS/COMPORTAMIENTO DEL SISTEMA 
 
