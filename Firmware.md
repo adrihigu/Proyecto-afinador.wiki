@@ -14,4 +14,20 @@ Por ello, se planteó enviar por separado ambas lecturas, diferenciadas por dos 
 
 Sin embargo, solo fue posible muestrear a la frecuencia de 3640.89, esto es debido a que existen dos bits de control por byte de la transmisión serial, que ocupan ancho de banda adicional. Al tomarse en cuenta, disminuyen la frecuencia de muestreo máxima hasta los 3740 Hz, pero se asignó el tiempo de interrupción que daba la frecuencia mencionada debido a que es el aquel CodeWarrior permitía.
 
+Las interrupciones utilizadas para el muestreo de las señales fueron implementadas a través del bloque "TimerInt" de CodeWarrior, que se dispara cada 274,658 us. En la subrutina que maneja la interrupción, se cambia el estado del primer canal de conversión analógico-digital a "MEDIR", además, hay un contador que aumenta cada vez que se entra a la interrupción y que al alcanzar el valor 78, cambia el estado del segundo canal analógico a "MEDIR". Así, se tiene la frecuencia de muestreo de 60Hz para el segundo canal del ADC.
+
+![](https://www.5hertz.com/image/cache/catalog/tutoriales/conceptos/pullup-500x500.jpg)
+
+_**Figura 2.** Resistencia de Pull Up_
+
+Para los sensores digitales fueron utilizados cuatro bloques "BitIO" asignados como entrada a los registros de los pulsadores del DEMOQE. Estos fueron configurados como resistencias del Pull Up, cuya representación es mostrada en la figura 2. Cuando el pulsador está levantado, se mide la caida de voltaje de Vcc (bit 1), mientras que cuando es presionado se cortocircuita la salida a tierra (bit 0).
+
+En la parte principal del programa, se tiene una máquina de estados con la siguiente lógica: 
+
+_ESPERAR:_ estado por defecto del sistema. Espera al disparo de la interrupción
+
+_MEDIR:_ guarda en una variable la medida del canal 1 y, si el contador es 78, guarda la medida del canal 2 y reinicia la cuenta. Cambia el estado del sistema a "ENVIAR"
+
+_ENVIAR:_ codifica el valor de la medida del canal 1 de acuerdo al protocolo de la figura 1 (incluyendo los valores de los sensores digitales), y si el estado del canal 2 es "MEDIR", también codifica la medida del canal 2. Luego, realiza el envío por puerto serial de los datos codificados.
+
 Por otro lado, la cuantización se hizo en 12 bits para ambos canales de adquisición, esto es, 4095 niveles de decisión.
