@@ -14,7 +14,12 @@ Dado que está hecho en Java con programación orientada a objetos, para hacer u
 
 En la parte principal del programa, se procesan los datos solo cuando el buffer que contiene los valores del primer canal analógico alcanza el número de muestras especificadas. Luego, se llama al método “getPitch()” introduciendo como parámetro el arreglo de datos, devolviendo un objeto “PitchDetectionResult”. Este a su vez posee un método que devuelve la frecuencia captada en una variable float, que es guardada en una lista para su visualización en la interfaz de usuario. Finalmente, la lista con los valores de la señal del micrófono es borrada.
 
-Los elementos más importantes de la **interfaz de usuario** son: 
+![](https://image.ibb.co/cYpf7H/interfaz.png)
+
+_**Figura 1.** Interfaz de usuario_
+
+
+Los elementos más importantes de la **interfaz de usuario** (Figura 1) son: 
 
 El gráfico de barras verticales que se desplaza a medida que se detectan nuevos tonos. Cada rectángulo representa la altura musical del tono, donde el más reciente aparece a la derecha con su nombre y una barra horizontal a lo largo de la ventana.
 
