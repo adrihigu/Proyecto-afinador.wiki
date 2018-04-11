@@ -1,5 +1,0 @@
-- Justificación del proyecto y fuente de ideas. Responsable: ambos
-- Metodología de diseño (evolución de los primeros esquemas teóricos del proyecto)
-- Desarrollo teórico de filtros usados y su necesidad en el diseño
-- Diagrama de bloques (explicado)
-- REFERENCIAS
