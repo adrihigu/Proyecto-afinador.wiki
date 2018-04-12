@@ -8,5 +8,6 @@
 
 ### Autores:
 
-Adrian Higuerey. Carnet 13-10667
+Adrián Higuerey. Carnet 13-10667
+
 Jorge Garrido. Carnet 11-10366
