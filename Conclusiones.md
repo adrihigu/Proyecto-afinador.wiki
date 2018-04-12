@@ -9,6 +9,6 @@ Al introducir múltiples tonos como entrada al micrófono, el sistema eventualme
 Finalmente, se ha comprobado que la determinación de la frecuencia mediante el algoritmo usado es bastante exacta. Es posible explotar ese hecho para mejorar el afinador musical que hemos presentado, por ejemplo, agregando tres niveles de decisión para cada tono correspondientes a estar un poco por encima, un poco por debajo y en el centro de un tono en particular.
 
 
-[![Afinador Musical](https://image.ibb.co/hCmMGn/Video.png)](https://github.com/adrihigu/Proyecto-afinador/blob/master/Imagenes/VideoIntro.mp4)
+[![Afinador Musical](https://image.ibb.co/hCmMGn/Video.png)](https://github.com/adrihigu/Proyecto-afinador/blob/master/Imagenes/VideoIntro.mp4?raw=true)
 
 **Video de prueba del proyecto. _(Haga click para ver)_**
