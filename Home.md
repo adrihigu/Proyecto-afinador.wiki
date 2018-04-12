@@ -36,7 +36,7 @@ Posee cuatro principales funcionalidades o modos de operación que pueden ser co
 
 **_Diagrama de bloques de todo el sistema en general._**
 
-### **Referencias**
+## **Referencias**
 - [Voice Tuner and its Effects (Nitin Sitaraman, Emmanuel Denloye)](https://people.ece.cornell.edu/land/courses/ece4760/FinalProjects/s2009/ns325_eod2/ns325_eod2/index.html)
 - [Transmisión de la Voz](http://elastixtech.com/fundamentos-de-telefonia/transmision-de-la-voz/)
 - [Frecuencia de las notas musicales](http://latecladeescape.com/h/2015/08/frecuencia-de-las-notas-musicales)
