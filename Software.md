@@ -14,9 +14,22 @@ Dado que está hecho en Java con programación orientada a objetos, para hacer u
 
 En la parte principal del programa, se procesan los datos solo cuando el buffer que contiene los valores del primer canal analógico alcanza el número de muestras especificadas. Luego, se llama al método “getPitch()” introduciendo como parámetro el arreglo de datos, devolviendo un objeto “PitchDetectionResult”. Este a su vez posee un método que devuelve la frecuencia captada en una variable float, que es guardada en una lista para su visualización en la interfaz de usuario. Finalmente, la lista con los valores de la señal del micrófono es borrada.
 
-![](https://image.ibb.co/cYpf7H/interfaz.png)
+![](https://image.ibb.co/d0UoU7/Captura_dinamico.png)
 
-_**Figura 1.** Interfaz de usuario_
+_**Figura 1.** Interfaz de usuario en modo dinámico_
+
+![](https://image.ibb.co/dAxsp7/Captura_est_tico.png)
+
+_**Figura 2.** Interfaz de usuario en modo estático_
+
+
+![](https://image.ibb.co/io7dwn/Captura_dinamico.png)
+
+_**Figura 3.** Interfaz de usuario en modo afinador de guitarra_
+
+![](https://image.ibb.co/fjmSp7/Captura_violin.png)
+
+_**Figura 4.** Interfaz de usuario en modo afinador de violín_
 
 
 Los elementos más importantes de la **interfaz de usuario** (Figura 1) son: 
