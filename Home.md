@@ -1,7 +1,12 @@
-### EC3882 Laboratorio de Proyectos II. Afinador musical
+# EC3882 Laboratorio de Proyectos II. Afinador Musical
 
-<video src="https://github.com/adrihigu/Proyecto-afinador/blob/master/Imagenes/WhatsApp%20Video%202018-04-12%20at%202.26.50%20PM.mp4" width="320" height="200" controls preload></video>
+[![Afinador Musical](https://image.ibb.co/d0UoU7/Captura_dinamico.png)](https://github.com/adrihigu/Proyecto-afinador/blob/master/Imagenes/VideoHOME.mp4?raw=true)
 
-# Autores: Adrian Higuerey/Carnet 13-10667 y Jorge Garrido/carnet 11-10366
+(Haga click para ver video)
+
+### Autores:
+
+Adrian Higuerey. Carnet 13-10667
+Jorge Garrido. Carnet 11-10366
 
 
