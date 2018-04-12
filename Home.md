@@ -30,6 +30,12 @@ Posee cuatro principales funcionalidades o modos de operación que pueden ser co
 
 ![](https://image.ibb.co/eZObBc/Cronograma.png)
 
+## **Diagrama de bloques del sistema en general**
+
+![](https://github.com/adrihigu/Proyecto-afinador/blob/master/Imagenes/Captura13_2.png)
+
+_Diagrama de bloques de todo el sistema en general._
+
 ### **Referencias**
 - [Voice Tuner and its Effects (Nitin Sitaraman, Emmanuel Denloye)](https://people.ece.cornell.edu/land/courses/ece4760/FinalProjects/s2009/ns325_eod2/ns325_eod2/index.html)
 - [Transmisión de la Voz](http://elastixtech.com/fundamentos-de-telefonia/transmision-de-la-voz/)
