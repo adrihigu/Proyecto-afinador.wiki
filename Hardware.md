@@ -109,7 +109,7 @@ Ahora bien, para el sistema del potenciómetro, la señal de trabajo, tanto en l
 
 En resumen el sistema descrito anteriormente se puede resumir en el siguiente diagrama de bloques,
 
-[[/Imagenes/Captura13.png]]
+![](https://github.com/adrihigu/Proyecto-afinador/blob/master/Imagenes/Captura13_1.png)
 
 **_Figura 10. Diagrama de bloques del sistema descrito previamente, La salida V1 corresponde al sistema de audio y V2 al sistema del potenciómetro._**
 
